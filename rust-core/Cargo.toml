@@ -1,0 +1,29 @@
+[package]
+name    = "rnrsa"
+version = "0.0.1"
+edition = "2021"
+authors = ["Morgan Metz <morgan.metz@eyekon.xyz>"]
+
+[lib]
+name       = "rnrsa"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
+rsa         = { version = "0.9.10", features = ["sha2"] }
+serde       = { version = "1.0", features = ["derive"] }
+serde_json  = "1.0"
+base64      = "0.22"
+sha2        = "0.10"
+rand_core   = { version = "0.6", features = ["getrandom"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni         = { version = "0.21", features = ["invocation"] }
+
+[build-dependencies]
+cbindgen    = "0.27"
+
+[profile.release]
+opt-level = 3
+lto       = true
+panic     = "abort"
+strip     = true

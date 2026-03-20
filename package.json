@@ -1,0 +1,43 @@
+{
+  "name": "react-native-rnrsa",
+  "version": "0.0.1",
+  "description": "React Native RSA via Rust FFI",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "tsc && cd plugin && npx tsc",
+    "prepare": "tsc && cd plugin && npx tsc"
+  },
+  "files": [
+    "lib/",
+    "src/",
+    "ios/",
+    "android/",
+    "rust-core/target/RnRsa.xcframework/",
+    "rust-core/target/release/rnrsa.h",
+    "plugin/build/",
+    "app.plugin.js",
+    "react-native.config.js",
+    "react-native-rnrsa.podspec"
+  ],
+  "peerDependencies": {
+    "react-native": ">=0.60.0",
+    "expo": ">=49.0.0"
+  },
+  "peerDependenciesMeta": {
+    "expo": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react-native": "^0.72.0",
+    "expo": ">=49.0.0",
+    "typescript": "^5.0.0"
+  },
+  "expo": {
+    "autolinking": {
+      "nativeModulesDir": "."
+    }
+  },
+  "license": "MIT"
+}

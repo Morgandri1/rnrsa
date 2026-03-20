@@ -1,0 +1,1 @@
+/Users/metatron/Documents/rnrsa/rust-core/target/debug/librnrsa.a: /Users/metatron/Documents/rnrsa/rust-core/build.rs /Users/metatron/Documents/rnrsa/rust-core/src/keys.rs /Users/metatron/Documents/rnrsa/rust-core/src/lib.rs
